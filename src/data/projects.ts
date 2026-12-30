@@ -123,9 +123,9 @@ export const drawingsData: CadDrawingProject[] = [
     sheets: [
       {
         sheetNo: "MD-E01-001",
-        title: "Sheet 1 — 3-Phase Power & 230 V AC Control Schematic",
+        title: "Sheet 1 — 3-Phase Power & 230 V AC Control Schematic (Rev 01)",
         previewImage: "/portfolio/MD_E01_001_Motor_Control_Schematic.png",
-        pdfUrl: "/portfolio/MD_E01_001_Motor_Control_Schematic.pdf",
+        pdfUrl: "/portfolio/MD_E01_Industrial_Motor_Control_System_REV01.pdf",
       },
       {
         sheetNo: "MD-E01-002",
