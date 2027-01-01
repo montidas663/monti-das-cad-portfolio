@@ -18,7 +18,7 @@ export function ArchiveIndex() {
   return (
     <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
       {/* Left: Crisp Hairline Catalogue Rows */}
-      <div className="divide-y divide-hairline border-y border-hairline lg:col-span-7">
+      <div className="min-w-0 divide-y divide-hairline border-y border-hairline lg:col-span-7">
         {drawingsData.map((project, idx) => {
           const isSelected = project.slug === activeSlug;
           return (
@@ -27,30 +27,30 @@ export function ArchiveIndex() {
               href={`/projects/${project.slug}`}
               onMouseEnter={() => setActiveSlug(project.slug)}
               onFocus={() => setActiveSlug(project.slug)}
-              className={`group flex flex-col gap-3 py-5 transition-colors sm:flex-row sm:items-center sm:justify-between ${
-                isSelected ? "bg-surface/80 px-4 -mx-4" : "hover:bg-surface/50"
+              className={`group flex w-full min-w-0 flex-col gap-3 py-5 transition-colors sm:flex-row sm:items-center sm:justify-between ${
+                isSelected ? "bg-surface/80 px-3 sm:px-4" : "hover:bg-surface/50"
               }`}
             >
-              <div className="flex items-baseline gap-4 min-w-0">
+              <div className="flex min-w-0 items-baseline gap-3 sm:gap-4">
                 <span
-                  className={`w-8 shrink-0 font-mono text-[11px] tracking-[0.14em] transition-colors ${
+                  className={`w-7 shrink-0 font-mono text-[11px] tracking-[0.14em] transition-colors ${
                     isSelected ? "font-semibold text-bronze" : "text-muted"
                   }`}
                 >
                   {String(idx + 1).padStart(2, "0")}
                 </span>
-                <div className="min-w-0">
-                  <h3 className="truncate font-display text-2xl font-normal tracking-tight text-foreground transition-colors group-hover:text-navy sm:text-[1.7rem]">
+                <div className="min-w-0 flex-1">
+                  <h3 className="break-words font-display text-xl font-normal leading-snug tracking-tight text-foreground transition-colors group-hover:text-navy sm:text-[1.7rem]">
                     {project.title}
                   </h3>
-                  <p className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+                  <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
                     {project.code} · {project.discipline} · {project.sheets.length}{" "}
                     {project.sheets.length === 1 ? "Sheet" : "Views"}
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-center justify-between gap-4 pl-12 sm:pl-0">
+              <div className="flex shrink-0 items-center justify-between gap-4 pl-10 sm:pl-0">
                 {/* Inline mobile thumbnail */}
                 <div className="h-12 w-16 overflow-hidden border border-hairline bg-white lg:hidden">
                   <Image
