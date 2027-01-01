@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --bg-primary: #f5f3ee;
-  --bg-secondary: #eae8e1;
-  --bg-surface: #ffffff;
-  --text-primary: #252a30;
-  --text-secondary: #68717d;
-  --accent-bronze: #a7835a;
-  --accent-bronze-hover: #8f6e49;
-  --navy-dark: #172536;
-  --navy-mid: #1f3146;
-  --border-fine: #dad8d0;
-  --border-strong: #c8c5bb;
+  --bg-primary: #f6f3ec;
+  --bg-secondary: #ece7dc;
+  --bg-surface: #fcfbf8;
+  --text-primary: #1b1d20;
+  --text-secondary: #62666d;
+  --accent-bronze: #9c7448;
+  --accent-bronze-hover: #7f5d38;
+  --navy-dark: #121c28;
+  --navy-mid: #1a2838;
+  --border-fine: #d8d2c5;
+  --border-strong: #bfb7a6;
 }
 
 @theme inline {
@@ -27,7 +27,7 @@
   --color-navy-hover: var(--navy-mid);
   --color-hairline: var(--border-fine);
   --color-hairline-strong: var(--border-strong);
-  --font-display: var(--font-space-grotesk), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, Cambria, serif;
   --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
 }
@@ -48,32 +48,26 @@ body {
   overflow-x: clip;
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-space-grotesk), -apple-system, BlinkMacSystemFont, sans-serif;
-}
-
-/* Subtle architectural engineering grid */
+/* Subtle archival drafting-vellum grid */
 .cad-grid {
   background-image:
-    linear-gradient(to right, rgba(23, 37, 54, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(23, 37, 54, 0.04) 1px, transparent 1px);
-  background-size: 36px 36px;
+    linear-gradient(to right, rgba(27, 29, 32, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 29, 32, 0.032) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
 .navy-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 40px 40px;
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
-/* Gentle studio entrance transition */
-@keyframes gentleReveal {
+/* Gentle monograph plate entrance */
+@keyframes plateReveal {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -82,7 +76,28 @@ h3 {
 }
 
 .reveal {
-  animation: gentleReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: plateReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subtle animated bronze drafting rule */
+.rule-link {
+  position: relative;
+}
+.rule-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.rule-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -92,9 +107,12 @@ h3 {
   .reveal {
     animation: none;
   }
+  .rule-link::after {
+    transition: none;
+  }
 }
 
 ::selection {
-  background-color: rgba(167, 131, 90, 0.22);
-  color: #172536;
+  background-color: rgba(156, 116, 72, 0.2);
+  color: #121c28;
 }
