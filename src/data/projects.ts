@@ -30,6 +30,203 @@ export interface CadDrawingProject {
 }
 
 export const drawingsData: CadDrawingProject[] = [
+  // ===== NEW FLAGSHIP PROJECTS (ELECTRICAL POWER, MECHANICAL 2D, 3D & 3D PRINTING) =====
+  {
+    slug: "e07-power-plant-220kv-gis-sld",
+    code: "E07",
+    drawingNo: "MD-E07-001",
+    discipline: "Electrical CAD",
+    title: "200 MW Combined-Cycle Power Plant & 220 kV GIS SLD",
+    sheetSize: "A2 Landscape (594 × 420 mm)",
+    scale: "NTS",
+    revision: "Rev 01",
+    software: "AutoCAD 2027 (ACADE Profile)",
+    summary:
+      "Master Single-Line Diagram for a 200 MW combined-cycle power plant and 220 kV One-and-a-Half Breaker (1.5 CB) GIS switchyard: dual 65 MW gas turbines, 70 MW steam turbine, three 85 MVA GSU transformers, 9 SF₆ breakers, IBT tie, black-start DG, and full ANSI relay legend.",
+    technicalHighlights: [
+      "Generation: 2× 65 MW GT + 70 MW STG (11.5 kV, 0.8 PF, 50 Hz) with GCBs and high-resistance NGR neutral earthing.",
+      "EHV GIS: 3-diameter One-and-a-Half Breaker (1.5 CB) 220 kV scheme (9 SF₆ CBs, 2000 A Al, 50 kA / 3 s).",
+      "Auxiliaries: 60 MVA 220/66 kV inter-bus transformer, dual 10 MVA UATs, 2.5 MVA Black-Start DG, 110 V DC & IEC 61850 GOOSE.",
+    ],
+    deliverables: [
+      "Editable native AutoCAD 2027 .DWG source file",
+      "Scaled vector A2 PDF master SLD sheet",
+      "Equipment rating schedule & ANSI C37.2 relay legend",
+    ],
+    sheets: [
+      {
+        sheetNo: "MD-E07-001",
+        title: "200 MW Power Plant & 220 kV 1.5-CB GIS Master SLD (A2)",
+        previewImage: "/portfolio/MD_E07_001_PowerPlant_220kV_SLD.png",
+        pdfUrl: "/portfolio/MD_E07_001_PowerPlant_220kV_SLD.pdf",
+      },
+    ],
+    disclaimer:
+      "Self-initiated illustrative portfolio drawing; not issued for construction or utility protection relay settings.",
+  },
+  {
+    slug: "e06-grid-substation-132-33-11kv-sld",
+    code: "E06",
+    drawingNo: "MD-E06-001",
+    discipline: "Electrical CAD",
+    title: "132 / 33 / 11 kV Grid Substation Master Single-Line Diagram",
+    sheetSize: "A2 Landscape (594 × 420 mm)",
+    scale: "NTS",
+    revision: "Rev 01",
+    software: "AutoCAD 2027 (ACADE Profile)",
+    summary:
+      "Comprehensive three-voltage substation SLD featuring a 132 kV double main busbar AIS switchyard with bus-coupler, dual 40/50 MVA OLTC power transformers, sectionalised 33 kV GIS switchgear with 10 MVAr detuned capacitor bank, 11 kV feeders, 110 V DC battery/charger, and IEC 61850 SCADA.",
+    technicalHighlights: [
+      "132 kV Double Busbar (1250 A Al, 40 kA / 3 s) with SF₆ breakers, CVTs, ZnO surge arresters & busbar/line protection.",
+      "2× 40/50 MVA 132/33 kV YNd11 OLTC power transformers feeding 33 kV GIS (1600 A Cu, 31.5 kA / 3 s) & 10 MVAr cap bank.",
+      "2× 10 MVA 33/11 kV distribution transformers, 500 kVA aux transformer, 200 Ah Ni-Cd 110 V DC system & PRP SCADA.",
+    ],
+    deliverables: [
+      "Editable native AutoCAD 2027 .DWG source file",
+      "Scaled vector A2 PDF master SLD sheet",
+      "Equipment fault-level schedule, ANSI legend & IEC symbol key",
+    ],
+    sheets: [
+      {
+        sheetNo: "MD-E06-001",
+        title: "132 / 33 / 11 kV Grid Substation Master SLD (A2)",
+        previewImage: "/portfolio/MD_E06_001_HV_Substation_SLD.png",
+        pdfUrl: "/portfolio/MD_E06_001_HV_Substation_SLD.pdf",
+      },
+    ],
+    disclaimer:
+      "Self-initiated illustrative portfolio drawing; ratings, CT ratios, and fault levels are design-basis assumptions.",
+  },
+  {
+    slug: "m05-two-stage-centrifugal-pump-ga",
+    code: "M05",
+    drawingNo: "MD-M05-001",
+    discipline: "Mechanical 2D CAD",
+    title: "Two-Stage Centrifugal Pump 2D Sectional GA & BOM",
+    sheetSize: "A2 Landscape (594 × 420 mm)",
+    scale: "1:2 (mm)",
+    revision: "Rev 01",
+    software: "AutoCAD 2027",
+    summary:
+      "API 610-style horizontal two-stage centrifugal pump general arrangement with hatched longitudinal Section A–A, DN150 PN40 end flange view, ISO 1101 concentricity GD&T frame, ballooned 12-item Bill of Materials, and hydraulic performance summary.",
+    technicalHighlights: [
+      "Section A–A detailing dual SS 316 closed radial impellers, interstage diaphragm, wear rings & mechanical seal cartridge.",
+      "6312-2RS & 22212 E bearings, stepped 42CrMo4 shaft, flexible spacer coupling & fabricated skid baseplate.",
+      "End view DN150 PN40 flange (8× Ø18 on Ø240 PCD), concentricity Ø0.03 M A–B & Ra 0.8 surface finish callout.",
+    ],
+    deliverables: [
+      "Editable native AutoCAD 2027 .DWG assembly drawing",
+      "Vector A2 PDF sectional GA sheet",
+      "12-item BOM & hydraulic design summary",
+    ],
+    sheets: [
+      {
+        sheetNo: "MD-M05-001",
+        title: "Two-Stage Centrifugal Pump — Section A–A GA, Flange & BOM",
+        previewImage: "/portfolio/MD_M05_001_Centrifugal_Pump_GA.png",
+        pdfUrl: "/portfolio/MD_M05_001_Centrifugal_Pump_GA.pdf",
+      },
+    ],
+    disclaimer:
+      "Self-initiated illustrative mechanical portfolio GA; not pressure-tested, manufactured, or certified.",
+  },
+  {
+    slug: "m06-planetary-gear-actuator-3d",
+    code: "M06",
+    drawingNo: "MD-M06-001",
+    discipline: "Mechanical 3D CAD",
+    title: "Epicyclic Planetary Gear Actuator 3D Solid & 4-View Plate",
+    sheetSize: "A2 Landscape (594 × 420 mm)",
+    scale: "3D Solid / Plate",
+    revision: "Rev 01",
+    software: "AutoCAD 2027 (3DSOLID)",
+    summary:
+      "Single-stage epicyclic planetary gear actuator modelled natively as AutoCAD 2027 3D solids, presented on a 4-panel technical plate with shaded 3D isometric assembly, exploded axial view, front orthographic gear train, verified kinematics, and BOM.",
+    technicalHighlights: [
+      "Coaxial condition verified: Zr = Zs + 2·Zp → 66 = 18 + 2(24) with normal module m = 2.5 mm, 20° pressure angle.",
+      "3-planet assembly condition verified: (Zs + Zr) / Np = 84 / 3 = 28 (exact integer spacing at 120°).",
+      "Fixed-ring reduction ratio: i = 1 + Zr / Zs = 4.67 : 1; face width b = 22 mm.",
+    ],
+    deliverables: [
+      "Native AutoCAD 2027 3DSOLID .DWG model",
+      "4-panel A2 technical plate PNG & PDF",
+      "Kinematics verification & major parts BOM",
+    ],
+    sheets: [
+      {
+        sheetNo: "MD-M06-001",
+        title: "Epicyclic Planetary Actuator — 3D Assembly, Exploded & Ortho Plate",
+        previewImage: "/portfolio/MD_M06_001_Planetary_Gearbox_3D.png",
+        pdfUrl: "/portfolio/MD_M06_001_Planetary_Gearbox_3D.pdf",
+      },
+    ],
+    disclaimer:
+      "Self-initiated illustrative 3D portfolio model; not FEA-validated, heat-treated, or load-certified.",
+  },
+  {
+    slug: "s01-harmonic-trefoil-knot-sculpture",
+    code: "S01",
+    drawingNo: "MD-S01-001",
+    discipline: "Mechanical 3D CAD",
+    title: "Harmonic Trefoil Knot — 3D Printable Bronze Sculpture",
+    sheetSize: "A2 Presentation Plate",
+    scale: "148 × 146 × 65 mm",
+    revision: "Rev 01",
+    software: "Parametric 3D / Binary STL",
+    summary:
+      "Gallery-style fluted (2,3) torus-knot desk sculpture designed for Resin SLA and Matte Bronze FDM 3D printing. Supplied as a watertight 13,200-facet binary STL mesh with twisted 6-flute cross-section and full studio print-spec plate.",
+    technicalHighlights: [
+      "13,200 manifold triangle facets exported as binary .STL ready for PrusaSlicer, Bambu Studio, or Cura.",
+      "Envelope: 148 × 146 × 65 mm with twisted 6-flute cross-section modulated along the (2,3) knot path.",
+      "Recommended print: 0.05 mm SLA or 0.12 mm Matte Bronze PLA, 15% gyroid infill, light tree supports.",
+    ],
+    deliverables: [
+      "Watertight binary .STL mesh (13,200 facets)",
+      "High-resolution studio print specification plate",
+      "Slicer parameters & material guidance",
+    ],
+    sheets: [
+      {
+        sheetNo: "MD-S01-001",
+        title: "Harmonic Trefoil Knot — Studio Render & 3D Print Plate",
+        previewImage: "/portfolio/MD_S01_001_Torus_Knot_Sculpture.png",
+      },
+    ],
+    disclaimer:
+      "Self-initiated parametric 3D-printable art sculpture (non-commercial portfolio piece).",
+  },
+  {
+    slug: "s02-fibonacci-lotus-vessel-sculpture",
+    code: "S02",
+    drawingNo: "MD-S02-001",
+    discipline: "Mechanical 3D CAD",
+    title: "Fibonacci Lotus Vessel — 3D Printable Ceramic Sculpture",
+    sheetSize: "A2 Presentation Plate",
+    scale: "Ø128 × 190 mm",
+    revision: "Rev 01",
+    software: "Parametric 3D / Binary STL",
+    summary:
+      "Counter-twisted 16-rib parametric amphora vessel designed specifically for 100% support-free FDM Spiral Vase mode and matte terracotta PLA / ceramic 3D printing. Manifold 25,800-facet binary STL mesh with max overhang ≤ 38°.",
+    technicalHighlights: [
+      "25,800 manifold triangle facets exported as binary .STL with smooth amphora base, belly, neck & flared rim.",
+      "16 dual-helical sinusoidal lotus flutes engineered for max overhang ≤ 38° (100% support-free).",
+      "Spiral Vase mode ready (0.6–0.8 mm nozzle, 0.20 mm layer, 2.4 mm solid bottom layers, ~145 g PLA).",
+    ],
+    deliverables: [
+      "Watertight binary .STL mesh (25,800 facets)",
+      "High-resolution studio print specification plate",
+      "Spiral-vase slicing & orientation specs",
+    ],
+    sheets: [
+      {
+        sheetNo: "MD-S02-001",
+        title: "Fibonacci Lotus Vessel — Studio Render & 3D Print Plate",
+        previewImage: "/portfolio/MD_S02_001_Fibonacci_Lotus_Vessel.png",
+      },
+    ],
+    disclaimer:
+      "Self-initiated parametric 3D-printable art sculpture (non-commercial portfolio piece).",
+  },
   // ===== MECHANICAL 3D CAD (FLAGSHIP) =====
   {
     slug: "m04-industrial-helical-gearbox-3d",
